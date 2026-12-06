@@ -1,0 +1,22 @@
+name: Propuesta
+description: Una mejora, un caso nuevo o una herramienta nueva.
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qué problema resuelve
+      description: La pregunta que alguien quiere responder y hoy no puede.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Fuentes
+      description: Datos o fórmulas con su fuente, si aplica.
