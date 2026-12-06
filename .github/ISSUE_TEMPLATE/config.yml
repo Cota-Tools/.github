@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar una vulnerabilidad
+    url: https://github.com/Cota-Tools/.github/blob/main/SECURITY.md
+    about: No publiques fallas de seguridad en un issue. Seguí la política de seguridad.

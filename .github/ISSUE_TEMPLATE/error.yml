@@ -1,0 +1,38 @@
+name: Error
+description: Un resultado incorrecto, una página rota o algo que no funciona.
+labels: ['bug']
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Dirección de la página donde pasa.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      description: Valores que ingresaste y qué hiciste, en orden.
+      placeholder: |
+        1. Abrí la página.
+        2. Ingresé 20 m² y 3 h por día.
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Qué esperabas y qué pasó
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navegador y sistema
+      placeholder: Firefox 140 en Android 16
+  - type: textarea
+    id: source
+    attributes:
+      label: Fuente
+      description: Si el error es de un dato o una fórmula, el enlace a la fuente que lo contradice.
